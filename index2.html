@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Solanki — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles2.css" />
+</head>
+<body>
+  <div class="light-bg-anim" aria-hidden="true"><div class="sphere sphere-1"></div><div class="sphere sphere-2"></div><div class="sphere sphere-3"></div><div class="sphere sphere-4"></div><div class="sphere sphere-5"></div><div class="sphere sphere-6"></div></div>
+
+  <!-- Thin 2px Fixed Terracotta Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Transparent Floating Right-Side Icon Navigation Rail -->
+  <button type="button" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <nav id="side-nav" aria-label="Section Navigation">
+    <a href="#hero" class="nav-item active" data-section="hero" aria-label="Home">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+      <span class="nav-tooltip">Home</span>
+    </a>
+    <a href="#about" class="nav-item" data-section="about" aria-label="About">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg>
+      <span class="nav-tooltip">About</span>
+    </a>
+    <a href="#skills" class="nav-item" data-section="skills" aria-label="Expertise">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      <span class="nav-tooltip">Expertise</span>
+    </a>
+    <a href="#experience" class="nav-item" data-section="experience" aria-label="Experience">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+      <span class="nav-tooltip">Experience</span>
+    </a>
+    <a href="#projects" class="nav-item" data-section="projects" aria-label="Projects">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span class="nav-tooltip">Projects</span>
+    </a>
+    <a href="#education" class="nav-item" data-section="education" aria-label="Education">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+      <span class="nav-tooltip">Education</span>
+    </a>
+    <a href="#contact" class="nav-item" data-section="contact" aria-label="Contact">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+      <span class="nav-tooltip">Contact</span>
+    </a>
+  </nav>
+
+  <!-- STICKY HERO SECTION -->
+  <header id="hero">
+    <div class="hero-inner">
+      <div class="availability-badge">
+        <span class="status-dot"></span>
+        <span>Available for Backend &amp; Full Stack Roles · Bengaluru, India</span>
+      </div>
+
+      <h1 class="hero-title">
+        Building dependable <span class="accent-word">backends</span> &amp; sharp digital products.
+      </h1>
+
+      <p class="hero-desc">
+        I'm Aman Solanki, a Full Stack Developer specializing in Node.js, PostgreSQL, REST APIs, and React. Focused on clean architecture, resilient data layers, and thoughtful user interfaces.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        <a href="Myresume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Preview Resume</a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/aman-solanki-492bb5426/" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- STACKED CURTAIN EDITORIAL CONTENT SHEET -->
+  <main class="content-sheet">
+
+    <!-- 1. ABOUT SECTION -->
+    <section id="about">
+      <div class="container reveal">
+        <span class="eyebrow">01 — About</span>
+        <h2 style="margin-bottom: 1.25rem;">Built for clarity.</h2>
+        <p class="about-statement">
+          Computer Science graduate &amp; Full Stack Developer focused on dependable backend APIs, clean database architecture, and sharp web &amp; mobile interfaces.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-label">Focus</span>
+            <span class="highlight-value">Backend-First Engineering</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Architecture</span>
+            <span class="highlight-value">Relational Schemas &amp; REST APIs</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-label">Delivery</span>
+            <span class="highlight-value">Clean Web &amp; Mobile UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SKILLS & EXPERTISE (Cardless Editorial Horizontal Ledger) -->
+    <section id="skills" class="section-divider">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">02 — Expertise</span>
+          <h2>Technical stack.</h2>
+          <p class="section-subtitle">Core technologies used across production backend services, relational databases, and frontend interfaces.</p>
+        </div>
+
+        <div class="skills-icons-grid">
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7L12 2z"/></svg><span>Node.js</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6-6-6M12 19h8"/></svg><span>Express.js</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg><span>TypeScript</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><span>JavaScript</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg><span>React Native</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg><span>PostgreSQL</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/></svg><span>MySQL</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C9 7 7 10.5 7 14a5 5 0 0 0 10 0c0-3.5-2-7-5-12z"/><line x1="12" y1="19" x2="12" y2="22"/></svg><span>MongoDB</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Redis</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>Sequelize</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/></svg><span>React</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7a5 5 0 1 0 5 5"/><circle cx="12" cy="12" r="1.5"/></svg><span>Redux Toolkit</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg><span>WebRTC</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>JWT / RBAC</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg><span>Socket.IO</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="10" width="20" height="8" rx="2"/><path d="M6 10V6h4v4M10 6h4v4M14 10V6h4v4"/></svg><span>Docker</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>Git &amp; GitHub</span></div>
+          <div class="skill-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>FCM</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE -->
+    <section id="experience" class="section-divider">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">03 — Experience</span>
+          <h2>Work history.</h2>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-row">
+            <div>
+              <div class="exp-period">Jan 2026 – Present</div>
+              <div class="exp-company">Dalocal IT Softech</div>
+            </div>
+            <div>
+              <h3 class="exp-role">Full Stack Developer</h3>
+              <p class="exp-desc">
+                Backend-focused engineering across Node.js/TypeScript APIs, relational schema design, RBAC systems, and clean React frontend integration.
+              </p>
+              <div class="exp-tags">
+                <span class="exp-tag">Node.js</span>
+                <span class="exp-tag">TypeScript</span>
+                <span class="exp-tag">PostgreSQL</span>
+                <span class="exp-tag">RBAC</span>
+              </div>
+              <div class="exp-extra" hidden>
+                <ul>
+                  <li>Built student, employee, and faculty portals with company and university onboarding workflows.</li>
+                  <li>Integrated DigiLocker API for document verification and digital credential workflows.</li>
+                  <li>Implemented team management, employee management, and real-time chat.</li>
+                </ul>
+              </div>
+              <button type="button" class="exp-more-btn" aria-expanded="false">Read more</button>
+            </div>
+          </article>
+
+          <article class="exp-row">
+            <div>
+              <div class="exp-period">Jul 2025 – Dec 2025</div>
+              <div class="exp-company">Indivibe Infotech Pvt. Ltd.</div>
+            </div>
+            <div>
+              <h3 class="exp-role">Backend Development Intern</h3>
+              <p class="exp-desc">
+                Built REST APIs with Node.js, Express.js, and MySQL, improving request validation, database query clarity, and endpoint reliability.
+              </p>
+              <div class="exp-tags">
+                <span class="exp-tag">Node.js</span>
+                <span class="exp-tag">Express.js</span>
+                <span class="exp-tag">MySQL</span>
+                <span class="exp-tag">Postman</span>
+              </div>
+              <div class="exp-extra" hidden>
+                <ul>
+                  <li>Developed and tested RESTful APIs for core e-commerce operations.</li>
+                  <li>Implemented product management workflows, request validation, and data handling.</li>
+                  <li>Executed database queries and backend request processing.</li>
+                </ul>
+              </div>
+              <button type="button" class="exp-more-btn" aria-expanded="false">Read more</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS (Alternating Web + Mobile) -->
+    <section id="projects" class="section-divider">
+      <div class="container reveal">
+        <div class="section-header">
+          <span class="eyebrow">04 — Featured Work</span>
+          <h2>Selected projects.</h2>
+          <p class="section-subtitle">Click View My Work on either project to inspect the architecture, engineering notes, and multi-image gallery.</p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: Web Platform -->
+          <div class="project-row">
+            <div class="project-visual">
+              <div class="browser-frame">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-url">companyhub.internal / dashboard</span>
+                </div>
+                <div class="browser-screen" style="padding:0;overflow:hidden;">
+                  <img src="images/Screenshot (1388).png" alt="ORVANA ONE Dashboard" style="width:100%;height:auto;display:block;object-fit:cover;object-position:top;">
+                </div>
+              </div>
+              <p class="visual-caption">ORVANA ONE — Admin Console &amp; API Suite Preview</p>
+            </div>
+
+            <div class="project-info">
+              <span class="project-type">Web Platform</span>
+              <h3>ORVANA ONE</h3>
+              <p class="project-desc">
+                Centralized enterprise platform for employee records, department workflows, role-based access control, document uploads, and automated Postman API test collections backed by PostgreSQL.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Express.js</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">JWT Auth</span>
+              </div>
+              <div class="project-cta-row">
+                <button class="btn btn-primary" data-project="web">View My Work</button>
+                <a href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Mobile App -->
+          <div class="project-row reverse">
+            <div class="project-visual">
+              <div class="phone-wrap">
+                <div class="phone-frame">
+                  <div class="phone-notch"></div>
+                  <div class="phone-screen" style="padding:0;overflow:hidden;">
+                    <img src="images/WhatsApp Image 2026-12-26 at 10.59.05 PM (1).jpeg" alt="ORVANA ONE Mobile App" style="width:100%;height:100%;max-height:none;object-fit:cover;display:block;border-radius:18px;">
+                  </div>
+                </div>
+              </div>
+              <p class="visual-caption">Mobile Companion App — Responsive On-the-Go Workspace Preview</p>
+            </div>
+
+            <div class="project-info">
+              <span class="project-type">Mobile Application</span>
+              <h3>Mobile Companion App</h3>
+              <p class="project-desc">
+                Fast mobile client designed for daily employee check-ins, real-time notifications, task updates, and secure REST API synchronization with clean offline-friendly state management.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Mobile UI</span>
+                <span class="project-tag">REST APIs</span>
+                <span class="project-tag">Redux Toolkit</span>
+                <span class="project-tag">JWT Auth</span>
+              </div>
+              <div class="project-cta-row">
+                <button class="btn btn-primary" data-project="mobile">View My Work</button>
+                <a href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION (COMPLETELY TRANSPARENT) -->
+    <section id="education">
+      <div class="container reveal">
+        <div class="section-header" style="margin-bottom: 1.5rem;">
+          <span class="eyebrow">05 — Education</span>
+          <h2>Academic foundation.</h2>
+        </div>
+
+        <div class="edu-row">
+          <div class="edu-period">2021 – 2025</div>
+          <div>
+            <div class="edu-degree">B.Tech in Computer Science &amp; Engineering</div>
+            <div class="edu-school">S.D. Bansal College, Indore</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT (COMPLETELY TRANSPARENT) -->
+    <section id="contact">
+      <div class="container reveal">
+        <span class="eyebrow">06 — Contact</span>
+        <h2>Let's work together.</h2>
+        <p class="section-subtitle">Have a backend role, product idea, or engineering challenge? Reach out directly below.</p>
+
+        <div class="contact-grid">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <input type="text" id="contact-name" placeholder="Name" required />
+            </div>
+            <div class="form-field">
+              <input type="email" id="contact-email" placeholder="Email" required />
+            </div>
+            <div class="form-field">
+              <textarea id="contact-message" rows="3" placeholder="Message" required></textarea>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-primary">Send Message →</button>
+            </div>
+          </form>
+
+          <div class="quick-connect">
+            <h3>Quick connect</h3>
+            <p>Reach out directly through these channels:</p>
+            <div class="quick-links">
+              <button type="button" class="quick-link" id="copy-email-btn" data-email="amansolanki.tech@gmail.com">
+                <span>Copy Email</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+              <a href="https://www.linkedin.com/in/aman-solanki-492bb5426/" target="_blank" rel="noopener noreferrer" class="quick-link">
+                <span>LinkedIn ↗</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer" class="quick-link">
+                <span>GitHub ↗</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <span class="footer-brand">© 2027 Aman Solanki</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/aman-solanki-492bb5426/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:amansolanki.tech@gmail.com">Email</a>
+        </div>
+        <button type="button" class="back-top" id="back-to-top">
+          <span>Back to top ↑</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow" id="modal-type">Web Platform</span>
+      <h2 id="modal-title">Project Title</h2>
+      <p class="section-subtitle" id="modal-overview"></p>
+
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; margin: 1.25rem 0 2rem;">
+        <a id="modal-live" href="https://orvanaone.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live App ↗</a>
+        <a id="modal-github" href="https://github.com/theamanfreelancer2025-cell" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Repo ↗</a>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab is-active" data-mtab="gallery" aria-selected="true">Gallery</button>
+        <button type="button" class="modal-tab" data-mtab="about" aria-selected="false">About</button>
+      </div>
+
+      <div id="mtab-gallery">
+        <div class="gallery-grid" id="modal-gallery" style="margin-top: 1.25rem;"></div>
+      </div>
+
+      <div id="mtab-about" hidden>
+        <ul class="modal-bullets" id="modal-bullets" style="margin-top: 1.25rem; padding-left: 1.25rem; color: var(--muted); line-height: 1.8; list-style: disc;"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX ZOOM MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="lightbox-card">
+      <button type="button" class="modal-close" id="lightbox-close" style="position: absolute; top: 14px; right: 14px;" aria-label="Close preview">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow">Screenshot Preview</span>
+      <h3 id="lightbox-title" style="margin-bottom: 0.5rem;"></h3>
+      <p id="lightbox-desc" style="color: var(--muted); font-size: 0.92rem;"></p>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script2.js"></script>
+</body>
+</html>

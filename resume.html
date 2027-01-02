@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Solanki — Full Stack Developer Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #FFFFFF;
+      color: #333F50;
+      font-family: 'Plus Jakarta Sans', Calibri, Arial, sans-serif;
+      font-size: 9pt;
+      line-height: 1.16;
+      letter-spacing: normal;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 0.5in 0.6in;
+      background: #FFFFFF;
+    }
+
+    /* Header */
+    header {
+      padding-bottom: 2pt;
+    }
+
+    .name {
+      margin: 0;
+      font-size: 26pt;
+      font-weight: 700;
+      color: #172B4D;
+      line-height: 1.1;
+    }
+
+    .role-title {
+      margin: 3pt 0 4pt;
+      font-size: 12pt;
+      font-weight: 700;
+      color: #2563EB;
+    }
+
+    .contact {
+      margin: 0;
+      font-size: 9.5pt;
+      font-weight: 400;
+      color: #333F50;
+      line-height: 1.35;
+    }
+
+    .contact a {
+      color: #2563EB;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 7pt;
+    }
+
+    h2 {
+      margin: 0 0 3.5pt;
+      padding-bottom: 1.5pt;
+      font-size: 11pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #172B4D;
+      border-bottom: 1.5px solid #DCEEFF;
+    }
+
+    p {
+      margin: 0 0 4pt;
+      font-size: 10pt;
+      font-weight: 400;
+      color: #333F50;
+    }
+
+    /* Experience & Projects */
+    .entry {
+      margin-bottom: 6pt;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+    }
+
+    .company {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #172B4D;
+    }
+
+    .dates {
+      font-size: 9.5pt;
+      font-weight: 500;
+      color: #64748B;
+      white-space: nowrap;
+    }
+
+    .designation {
+      margin: 1.5pt 0 3pt;
+      font-size: 10pt;
+      font-weight: 600;
+      color: #2563EB;
+    }
+
+    .project-name {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #172B4D;
+    }
+
+    .project-links {
+      margin: 1.5pt 0 4pt;
+      font-size: 9.5pt;
+      font-weight: 400;
+      color: #333F50;
+    }
+
+    .project-links a {
+      color: #2563EB;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    ul {
+      margin: 2pt 0 0;
+      padding-left: 14pt;
+      list-style-type: disc;
+    }
+
+    li {
+      margin-bottom: 1.5pt;
+      font-size: 9.2pt;
+      font-weight: 400;
+      color: #333F50;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Skills */
+    .skill-line {
+      margin-bottom: 2.5pt;
+      font-size: 9.2pt;
+      font-weight: 400;
+      color: #333F50;
+      line-height: 1.3;
+    }
+
+    .skill-line strong {
+      color: #172B4D;
+    }
+
+    .skill-line:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Education */
+    .edu-degree {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #172B4D;
+    }
+
+    .edu-college {
+      margin-top: 2pt;
+      font-size: 10pt;
+      font-weight: 400;
+      color: #333F50;
+    }
+
+    /* Print Button */
+    .print-bar {
+      max-width: 210mm;
+      margin: 12px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .print-btn {
+      background: #172B4D;
+      color: #FFFFFF;
+      border: 0;
+      border-radius: 6px;
+      padding: 8px 16px;
+      font-family: 'Inter', Calibri, Arial, sans-serif;
+      font-size: 10pt;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Hyperlink preservation */
+    a[href] {
+      cursor: pointer;
+    }
+
+    @media print {
+      .page {
+        width: 210mm;
+        min-height: auto;
+        margin: 0;
+        padding: 0.34in 0.5in;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      a[href] {
+        color: #2563EB !important;
+        text-decoration: none !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="print-bar no-print">
+    <button type="button" class="print-btn" onclick="window.print()">
+      Download / Save as PDF
+    </button>
+  </div>
+
+  <main class="page">
+
+    <!-- Header -->
+    <header>
+      <h1 class="name">Aman Solanki</h1>
+
+      <p class="role-title">
+        Full Stack Developer | Backend Developer
+      </p>
+
+      <p class="contact">
+        Bangalore, India &bull; +91 6260536809 &bull;
+        <a href="mailto:amansolanki.tech@gmail.com">
+          amansolanki.tech@gmail.com
+        </a> |
+        <a href="https://www.linkedin.com/in/aman-solanki-492bb5426/"
+           target="_blank" rel="noopener">
+          LinkedIn
+        </a> |
+        <a href="https://github.com/theamanfreelancer2025-cell"
+           target="_blank" rel="noopener">
+          GitHub
+        </a> |
+        <a href="https://aman-portfolio-tan-pi.vercel.app/"
+           target="_blank" rel="noopener">
+          Portfolio
+        </a>
+      </p>
+    </header>
+
+    <!-- Professional Summary -->
+    <section>
+      <h2>Professional Summary</h2>
+
+      <p>
+        Full Stack Developer with <strong>1.5+ years of experience</strong>
+        building and integrating web applications, backend services, and
+        cross-platform mobile features. Experienced across the development
+        lifecycle, from responsive user interfaces with
+        <strong>React.js</strong> and <strong>React Native</strong> to
+        <strong>RESTful API development</strong>, relational database design,
+        authentication, and real-time systems. Skilled in
+        <strong>Node.js, Express.js, TypeScript, MySQL, TiDB, PostgreSQL,
+        Redis, and Socket.IO</strong>, with a strong focus on backend
+        engineering and scalable application architecture.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section>
+      <h2>Technical Skills</h2>
+
+      <p class="skill-line">
+        <strong>Backend &amp; API Development:</strong>
+        Node.js, Express.js, TypeScript, JavaScript, RESTful APIs, Sequelize ORM
+      </p>
+
+      <p class="skill-line">
+        <strong>Database &amp; Caching:</strong>
+        MySQL, TiDB, PostgreSQL, Redis, Relational Schema Design, Query Optimization
+      </p>
+
+      <p class="skill-line">
+        <strong>Authentication &amp; Validation:</strong>
+        JWT, Refresh Token Rotation, RBAC / ABAC, OTP Verification, Zod
+      </p>
+
+      <p class="skill-line">
+        <strong>Real-Time &amp; Background Jobs:</strong>
+        Socket.IO, Redis Adapter, WebRTC, BullMQ
+      </p>
+
+      <p class="skill-line">
+        <strong>Frontend &amp; Mobile:</strong>
+        React.js, React Native, Expo, Redux, RTK Query, HTML5, CSS3
+      </p>
+
+      <p class="skill-line">
+        <strong>Integrations &amp; Tools:</strong>
+        DigiLocker API, Firebase Cloud Messaging, Cloudinary, Docker,
+        Git, GitHub, Postman, EAS, Vercel, Render
+      </p>
+    </section>
+
+    <!-- Professional Experience -->
+    <section>
+      <h2>Professional Experience</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <span class="company">
+            Dalocal IT Softech &mdash; Bangalore, India
+          </span>
+          <span class="dates">Jan 2026 &ndash; Present</span>
+        </div>
+
+        <div class="designation">
+          Full Stack Developer &amp; Mobile App Developer (Project: NEION &amp; Enterprise)
+        </div>
+
+        <ul>
+          <li>
+            Developed features across student, employee, and faculty portals,
+            including company and university onboarding workflows.
+          </li>
+
+          <li>
+            Integrated the <strong>DigiLocker API</strong> to support digital
+            document verification and credential workflows.
+          </li>
+
+          <li>
+            Built employee and team-management features and contributed to
+            <strong>Socket.IO</strong> real-time communication using
+            <strong>Node.js, Express.js, MySQL, and Redis</strong>.
+          </li>
+
+          <li>
+            Worked across <strong>React.js</strong> web and
+            <strong>React Native</strong> mobile application features,
+            integrating them with backend REST APIs.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <span class="company">
+            Indivibe Infotech Pvt. Ltd. &mdash; Indore, India
+          </span>
+          <span class="dates">Jul 2025 &ndash; Dec 2025</span>
+        </div>
+
+        <div class="designation">Backend Developer Intern</div>
+
+        <ul>
+          <li>
+            Developed and tested <strong>Node.js</strong> and
+            <strong>Express.js</strong> REST APIs for core e-commerce
+            application workflows.
+          </li>
+
+          <li>
+            Worked with <strong>MySQL</strong> data operations and implemented
+            request validation and structured error handling for reliable
+            API processing.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Projects</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <span class="project-name">
+            ORVANA ONE &mdash; Enterprise Web &amp; Backend Platform
+          </span>
+          <span class="dates">2026 &ndash; Present</span>
+        </div>
+
+        <p class="project-links">
+          <a href="https://orvanaone.vercel.app/"
+             target="_blank" rel="noopener">Live Demo</a>
+          &bull;
+          <a href="https://github.com/theamanfreelancer2025-cell/company-hub-frontend"
+             target="_blank" rel="noopener">Frontend</a>
+          &bull;
+          <a href="https://github.com/theamanfreelancer2025-cell/company-hub-backend"
+             target="_blank" rel="noopener">Backend</a>
+        </p>
+
+        <ul>
+          <li>
+            <strong>Multi-Tenant Security:</strong>
+            Implemented company-scoped <strong>MySQL</strong> data isolation,
+            OTP-based onboarding, <strong>JWT</strong> access/refresh token
+            handling, and <strong>RBAC/ABAC</strong>.
+          </li>
+
+          <li>
+            <strong>Real-Time Collaboration:</strong>
+            Built <strong>Socket.IO + Redis Adapter</strong> messaging for
+            1:1 and group chats, plus <strong>WebRTC</strong>-based audio/video
+            meetings and screen sharing.
+          </li>
+
+          <li>
+            <strong>Business Workflows:</strong>
+            Developed project, task, issue, and audit-log features, with
+            <strong>BullMQ + Redis</strong> background jobs and
+            <strong>Cloudinary</strong> file uploads.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <span class="project-name">
+            ORVANA ONE &mdash; Mobile Companion App
+          </span>
+          <span class="dates">2026 &ndash; Present</span>
+        </div>
+
+        <p class="project-links">
+          <a href="https://github.com/theamanfreelancer2025-cell/companyhub-mobile"
+             target="_blank" rel="noopener">Mobile App</a>
+          &bull;
+          <a href="https://expo.dev/accounts/ovanaone/projects/MyMobileApp/builds/a1a6bc08-b1b0-4b1c-82df-1d51b79ce6c8"
+             target="_blank" rel="noopener">Android Build</a>
+        </p>
+
+        <ul>
+          <li>
+            Built a cross-platform mobile application using
+            <strong>React Native, Expo, and TypeScript</strong>,
+            integrated with shared Node.js/Express REST APIs.
+          </li>
+
+          <li>
+            Integrated <strong>Socket.IO</strong> for real-time messaging,
+            <strong>WebRTC</strong> for audio/video calling, and
+            <strong>Firebase Cloud Messaging</strong> device-token handling
+            for push notifications.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="entry-header">
+        <span class="edu-degree">
+          Bachelor of Technology (B.Tech)
+        </span>
+        <span class="dates">2021 &ndash; 2025</span>
+      </div>
+
+      <div class="edu-college">
+        S.D. Bansal College of Technology, Indore &bull;
+        Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
